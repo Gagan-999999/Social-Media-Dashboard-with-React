@@ -1,0 +1,108 @@
+{
+  "followers": [
+    {
+      "platform": "Facebook",
+      "icon": "/images/icon-facebook.svg",
+      "username": "@nathanf",
+      "followers": 1987,
+      "metric": "followers",
+      "change": 12,
+      "id": 1
+    },
+    {
+      "platform": "Twitter",
+      "icon": "/images/icon-twitter.svg",
+      "username": "@nathanf",
+      "followers": 1044,
+      "metric": "followers",
+      "change": 99,
+      "id": 2
+    },
+    {
+      "platform": "Instagram",
+      "icon": "/images/icon-instagram.svg",
+      "username": "@realnathanf",
+      "followers": "11k",
+      "metric": "followers",
+      "change": 1099,
+      "id": 3
+    },
+    {
+      "platform": "Youtube",
+      "icon": "/images/icon-youtube.svg",
+      "username": "Nathan F.",
+      "followers": 8239,
+      "metric": "subscribers",
+      "change": -144,
+      "id": 4
+    }
+  ],
+
+  "overview": [
+    {
+      "platform": "Facebook",
+      "icon": "/images/icon-facebook.svg",
+      "label": "Page Views",
+      "amount": 87,
+      "changeRate": 3,
+      "id": 1
+    },
+    {
+      "platform": "Facebook",
+      "icon": "/images/icon-facebook.svg",
+      "label": "Likes",
+      "amount": 52,
+      "changeRate": -2,
+      "id": 2
+    },
+    {
+      "platform": "Instagram",
+      "icon": "/images/icon-instagram.svg",
+      "label": "Likes",
+      "amount": 5462,
+      "changeRate": 2257,
+      "id": 3
+    },
+    {
+      "platform": "Instagram",
+      "icon": "/images/icon-instagram.svg",
+      "label": "Profile Views",
+      "amount": "52k",
+      "changeRate": 1375,
+      "id": 4
+    },
+    {
+      "platform": "Twitter",
+      "icon": "/images/icon-twitter.svg",
+      "label": "Retweets",
+      "amount": 117,
+      "changeRate": 303,
+      "id": 5
+    },
+
+    {
+      "platform": "Twitter",
+      "icon": "/images/icon-twitter.svg",
+      "label": "Likes",
+      "amount": 507,
+      "changeRate": 553,
+      "id": 6
+    },
+    {
+      "platform": "Youtube",
+      "icon": "/images/icon-youtube.svg",
+      "label": "Likes",
+      "amount": 107,
+      "changeRate": -19,
+      "id": 7
+    },
+    {
+      "platform": "Youtube",
+      "icon": "/images/icon-youtube.svg",
+      "label": "Total Views",
+      "amount": 1407,
+      "changeRate": -12,
+      "id": 8
+    }
+  ]
+}

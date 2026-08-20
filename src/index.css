@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  /* RAW COLOR PALETTE */
+  --gray-950: hsl(230, 17%, 14%);
+  --gray-900: hsl(232, 19%, 15%);
+  --gray-650: hsl(228, 12%, 44%);
+  --gray-400: hsl(230, 22%, 74%);
+
+  --navy-950: hsl(228, 28%, 20%);
+  --navy-900: hsl(223, 26%, 27%);
+  --navy-100: hsl(227, 47%, 96%);
+  --navy-50: hsl(240, 38%, 92%);
+
+  --green-500: hsl(163, 72%, 41%);
+  --white: hsl(0, 100%, 100%);
+
+  --red-500: hsl(356, 69%, 56%);
+  --red-700: hsl(348, 97%, 39%);
+
+  --blue-600: hsl(208, 92%, 53%);
+  --blue-500: hsl(203, 89%, 53%);
+  --blue-50: hsl(225, 100%, 98%);
+
+  --gradient-instagram: linear-gradient(
+    to right,
+    hsl(37, 97%, 70%),
+    hsl(5, 77%, 71%),
+    hsl(329, 70%, 58%)
+  );
+  --gradient-blue-green: linear-gradient(
+    45deg,
+    hsl(203, 89%, 53%),
+    hsl(163, 72%, 41%) 70%
+  );
+
+  /* SEMANTIC TOKENS */
+  /* DEFAULT DARK THEME */
+  --background: var(--gray-950);
+  --background-subtle: var(--gray-900);
+  --surface: var(--navy-950);
+  --surface-hover: var(--navy-900);
+
+  --foreground: var(--white);
+  --foreground-muted: var(--gray-400);
+
+  --brand-facebook: var(--blue-600);
+  --brand-twitter: var(--blue-500);
+  --brand-instagram: var(--gradient-instagram);
+  --brand-youtube: var(--red-700);
+
+  --positive: var(--green-500);
+  --negative: var(--red-500);
+  --toggle-track: var(--gradient-blue-green);
+}
+
+/* LIGHT THEME */
+[data-theme="light"] {
+  --background: var(--white);
+  --background-subtle: var(--blue-50);
+  --surface: var(--navy-100);
+  --surface-hover: var(--navy-50);
+  --foreground: var(--gray-950);
+  --foreground-muted: var(--gray-650);
+}
+
+@theme inline {
+  --font-inter: "Inter", sans-serif;
+
+  --color-background: var(--background);
+  --color-background-subtle: var(--background-subtle);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-brand-facebook: var(--brand-facebook);
+  --color-brand-twitter: var(--brand-twitter);
+  --color-brand-youtube: var(--brand-youtube);
+  --color-positive: var(--positive);
+  --color-negative: var(--negative);
+  --background-image-brand-instagram: var(--brand-instagram);
+  --background-image-toggle-track: var(--toggle-track);
+}
+
+@layer components {
+  .toggle-btn {
+    --btn-width: 2.8rem;
+    display: block;
+    width: var(--btn-width);
+    aspect-ratio: 2/1;
+    background: var(--background-image-toggle-track);
+    border-radius: 99rem;
+    position: relative;
+  }
+
+  .toggle-btn::after {
+    position: absolute;
+    content: "";
+    height: 72%;
+    aspect-ratio: 1;
+    top: 14%;
+    left: 7%;
+    background-color: var(--color-background-subtle);
+    border-radius: 50%;
+    transition: transform 250ms;
+  }
+
+  .checkbox:checked + .toggle-btn::after {
+    transform: translateX(calc(var(--btn-width) / 2));
+  }
+
+  .checkbox:focus-visible + .toggle-btn {
+    outline: 1px solid var(--color-foreground);
+    outline-offset: 2px;
+  }
+}
